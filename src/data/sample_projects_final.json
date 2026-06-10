@@ -1,0 +1,32 @@
+[
+  {
+    "id": "15043686-0866-4d5a-9016-3a6cbfd448fc",
+    "name": "CNCF - KubeEdge: Deep Integration with AMD Edge Nodes",
+    "term": "Term 3",
+    "year": "2025",
+    "organization_id": "622bbf07-b001-470c-8da8-b714bb127183",
+    "skills": [],
+    "mentors": [
+      "7c9baf18-9d1f-4a71-9563-9f604d1f0f64",
+      "fe8b1ce1-99de-4022-8459-d046694f0fc6"
+    ],
+    "mentees": [
+      "c9b84836-2a8e-4611-96b6-68af89ae4ed1"
+    ]
+  },
+  {
+    "id": "5a96f43c-d858-40c2-b556-2770ba6b03d4",
+    "name": "CNCF - Thanos: Implement fan-out query observability in Thanos",
+    "term": "Unknown",
+    "year": "Unknown",
+    "organization_id": "622bbf07-b001-470c-8da8-b714bb127183",
+    "skills": [],
+    "mentors": [
+      "d8534368-c303-4c48-878b-e933862facef",
+      "4bae0944-b520-4b17-ae27-910894932998"
+    ],
+    "mentees": [
+      "730cc1d3-4975-4fd9-9251-be12c688a3fa"
+    ]
+  }
+]

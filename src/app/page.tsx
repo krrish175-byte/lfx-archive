@@ -1,65 +1,92 @@
-import Image from "next/image";
+import { stats } from "@/lib/data";
+import { Card } from "@/components/ui/Card";
+import { SearchBar } from "@/components/ui/SearchBar";
+import { Users, GraduationCap, FolderKanban, Building2 } from "lucide-react";
+import Link from "next/link";
 
 export default function Home() {
+  const statCards = [
+    { title: "Organizations", value: stats.top_organizations_by_projects.length, icon: Building2, href: "/organizations", color: "text-blue-400" },
+    { title: "Projects", value: stats.most_active_years.reduce((acc, curr) => acc + (curr[1] as number), 0), icon: FolderKanban, href: "/projects", color: "text-purple-400" },
+    { title: "Mentors", value: stats.top_mentors_by_projects.length, icon: GraduationCap, href: "/mentors", color: "text-amber-400" },
+    { title: "Mentees", value: "2,000+", icon: Users, href: "/mentees", color: "text-emerald-400" }, // Mocked roughly from data
+  ];
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="flex flex-col gap-16 py-12">
+      {/* Hero Section */}
+      <section className="flex flex-col items-center justify-center text-center space-y-8 max-w-3xl mx-auto">
+        <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-400 pb-2">
+          The LFX Mentorship Archive
+        </h1>
+        <p className="text-lg md:text-xl text-zinc-400 leading-relaxed">
+          Explore the rich history of the Linux Foundation's mentorship programs. Discover projects, connect with mentors, and explore organizations driving open source forward.
+        </p>
+        
+        {/* Global Search -> Routes to Projects by default for MVP */}
+        <div className="w-full max-w-2xl mt-8">
+          <form action="/projects" className="relative w-full">
+            <SearchBar placeholder="Search for projects, technologies, or keywords..." />
+          </form>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </section>
+
+      {/* Stats Grid */}
+      <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        {statCards.map((stat) => (
+          <Link key={stat.title} href={stat.href}>
+            <Card className="flex items-center gap-6 group">
+              <div className={`p-4 rounded-2xl bg-zinc-800/50 group-hover:bg-zinc-800 transition-colors ${stat.color}`}>
+                <stat.icon className="w-8 h-8" />
+              </div>
+              <div>
+                <p className="text-sm font-medium text-zinc-400">{stat.title}</p>
+                <p className="text-3xl font-bold text-zinc-100">{stat.value}</p>
+              </div>
+            </Card>
+          </Link>
+        ))}
+      </section>
+
+      {/* Top Skills & Active Years */}
+      <section className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <Card>
+          <h3 className="text-xl font-semibold mb-6 flex items-center gap-2">
+            <span className="w-2 h-6 rounded-full bg-blue-500"></span>
+            Most Common Skills
+          </h3>
+          <div className="flex flex-wrap gap-2">
+            {stats.most_common_skills.slice(0, 20).map((skill) => (
+              <Link key={skill[0]} href={`/mentees?q=${encodeURIComponent(skill[0])}`}>
+                <span className="inline-flex items-center px-3 py-1 rounded-full bg-zinc-800 border border-zinc-700 text-sm hover:bg-zinc-700 transition-colors cursor-pointer text-zinc-300">
+                  {skill[0]} <span className="ml-2 text-zinc-500 text-xs">{skill[1]}</span>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </Card>
+
+        <Card>
+          <h3 className="text-xl font-semibold mb-6 flex items-center gap-2">
+            <span className="w-2 h-6 rounded-full bg-purple-500"></span>
+            Most Active Years
+          </h3>
+          <div className="space-y-4">
+            {stats.most_active_years.map((year) => (
+              <div key={year[0]} className="flex items-center justify-between">
+                <span className="text-zinc-300 font-medium">{year[0]}</span>
+                <div className="flex-1 mx-4 h-2 bg-zinc-800 rounded-full overflow-hidden">
+                  <div 
+                    className="h-full bg-purple-500 rounded-full" 
+                    style={{ width: `${((year[1] as number) / (stats.most_active_years[0][1] as number)) * 100}%` }}
+                  />
+                </div>
+                <span className="text-zinc-400 text-sm tabular-nums w-8 text-right">{year[1]}</span>
+              </div>
+            ))}
+          </div>
+        </Card>
+      </section>
     </div>
   );
 }

@@ -1,0 +1,638 @@
+{
+  "top_organizations_by_projects": [
+    {
+      "name": "Cloud Native Computing Foundation (CNCF)",
+      "projects": 729
+    },
+    {
+      "name": "Unknown",
+      "projects": 197
+    },
+    {
+      "name": "Hyperledger Foundation",
+      "projects": 101
+    },
+    {
+      "name": "Open Mainframe Project",
+      "projects": 32
+    },
+    {
+      "name": "LFDT",
+      "projects": 18
+    },
+    {
+      "name": "LF Networking",
+      "projects": 6
+    },
+    {
+      "name": "CCC",
+      "projects": 5
+    },
+    {
+      "name": "LF Networking OPNFV",
+      "projects": 4
+    },
+    {
+      "name": "LF Networking ONAP",
+      "projects": 4
+    },
+    {
+      "name": "Hardware Abstraction Layer Transitional Library for Software to Hardware Posits For RISC-V",
+      "projects": 1
+    },
+    {
+      "name": "LF Energy",
+      "projects": 1
+    },
+    {
+      "name": "Cloudforet Plugin Development",
+      "projects": 1
+    },
+    {
+      "name": "Software Discovery Tool",
+      "projects": 1
+    },
+    {
+      "name": "Open@RIT",
+      "projects": 1
+    },
+    {
+      "name": "OpenBao",
+      "projects": 1
+    },
+    {
+      "name": "Port & Polish: Software Optimization for RISC-V",
+      "projects": 1
+    },
+    {
+      "name": "Cloudforet NHN cloud Plugin Development",
+      "projects": 1
+    },
+    {
+      "name": "Cloudforet Naver cloud Plugin Development",
+      "projects": 1
+    },
+    {
+      "name": "Zowe",
+      "projects": 1
+    },
+    {
+      "name": "Hypereldger",
+      "projects": 1
+    },
+    {
+      "name": "All In",
+      "projects": 0
+    },
+    {
+      "name": "Cloud native measurement, reporting and validation of carbon emissions",
+      "projects": 0
+    },
+    {
+      "name": "Jenkins",
+      "projects": 0
+    },
+    {
+      "name": "TiKV",
+      "projects": 0
+    },
+    {
+      "name": "Envoy Proxy",
+      "projects": 0
+    },
+    {
+      "name": "FINOS",
+      "projects": 0
+    },
+    {
+      "name": "KubeVirt",
+      "projects": 0
+    },
+    {
+      "name": "Fluentd",
+      "projects": 0
+    },
+    {
+      "name": "KubeEdge",
+      "projects": 0
+    },
+    {
+      "name": "OpenEBS",
+      "projects": 0
+    },
+    {
+      "name": "Confidential Computing Fellowship",
+      "projects": 0
+    },
+    {
+      "name": "RISC-V International",
+      "projects": 0
+    },
+    {
+      "name": "O-RAN-SC Code Quality Improvement",
+      "projects": 0
+    },
+    {
+      "name": "Environmentally Sensitive Growth Module and Online Courses for Forest Greenhouse Gas Estimates",
+      "projects": 0
+    },
+    {
+      "name": "COBOL Programming Course updates",
+      "projects": 0
+    },
+    {
+      "name": "SPDX Online Tools",
+      "projects": 0
+    },
+    {
+      "name": "LF Networking OPNFV - Software Delivery Verification Tool Development and Testing",
+      "projects": 0
+    },
+    {
+      "name": "Supervisor Domains Priv. ISA Extension Emulation",
+      "projects": 0
+    },
+    {
+      "name": "Alternate Numerical Notations for RISC-V",
+      "projects": 0
+    },
+    {
+      "name": "Enable BGP on Alpine virtual switch",
+      "projects": 0
+    },
+    {
+      "name": "Enable ONAP to deploy Kubernetes workloads",
+      "projects": 0
+    },
+    {
+      "name": "LF Networking ONAP - Security Requirements - SDC",
+      "projects": 0
+    },
+    {
+      "name": "Integrated cloud native reference stack for edge use cases",
+      "projects": 0
+    },
+    {
+      "name": "LF Networking OPNFV - Barometer CI Development and Test Case Creation",
+      "projects": 0
+    },
+    {
+      "name": "Adding cSONiC support in sonic community testbed topology",
+      "projects": 0
+    },
+    {
+      "name": "Enhancing Redis Access Efficiency and Robustness in SONiC",
+      "projects": 0
+    },
+    {
+      "name": "LF Networking - Anuket AI/ML Models for NFV Usecases R&D",
+      "projects": 0
+    },
+    {
+      "name": "CCC - Certifier Framework: Expanding Platform and Application Opportunities",
+      "projects": 0
+    },
+    {
+      "name": "Chaos Mesh",
+      "projects": 0
+    },
+    {
+      "name": "Basic Azure Pipeline with Alpine and KNE",
+      "projects": 0
+    }
+  ],
+  "top_mentors_by_projects": [
+    {
+      "name": "Lee Calcote",
+      "projects": 69
+    },
+    {
+      "name": "Hung-Ying Tai",
+      "projects": 30
+    },
+    {
+      "name": "Michael Yuan",
+      "projects": 24
+    },
+    {
+      "name": "Tom Slanda",
+      "projects": 23
+    },
+    {
+      "name": "Yuri Shkuro",
+      "projects": 22
+    },
+    {
+      "name": "Ren Hongcai",
+      "projects": 21
+    },
+    {
+      "name": "Barun Acharya",
+      "projects": 20
+    },
+    {
+      "name": "Shuting Zhao",
+      "projects": 20
+    },
+    {
+      "name": "Shuah Khan",
+      "projects": 19
+    },
+    {
+      "name": "Yue Bao",
+      "projects": 17
+    },
+    {
+      "name": "Orlin Vasilev",
+      "projects": 17
+    },
+    {
+      "name": "Jim Bugwadia",
+      "projects": 17
+    },
+    {
+      "name": "Yi-Ying He",
+      "projects": 16
+    },
+    {
+      "name": "Vadim Bauer",
+      "projects": 16
+    },
+    {
+      "name": "Jonah Kowall",
+      "projects": 16
+    },
+    {
+      "name": "Rene Dudfield",
+      "projects": 14
+    },
+    {
+      "name": "Andy Anderson",
+      "projects": 13
+    },
+    {
+      "name": "Peter Somogyvari",
+      "projects": 13
+    },
+    {
+      "name": "fisher fisher",
+      "projects": 13
+    },
+    {
+      "name": "Yash Sharma",
+      "projects": 11
+    },
+    {
+      "name": "S.Santhosh Nagaraj",
+      "projects": 11
+    },
+    {
+      "name": "Zicong Chen",
+      "projects": 11
+    },
+    {
+      "name": "Yarille Ortiz",
+      "projects": 10
+    },
+    {
+      "name": "Craig Box",
+      "projects": 10
+    },
+    {
+      "name": "Rafael Belchior",
+      "projects": 10
+    },
+    {
+      "name": "Prasanth Baskar",
+      "projects": 10
+    },
+    {
+      "name": "Zhen Chang",
+      "projects": 10
+    },
+    {
+      "name": "Bartlomiej P\u0142otka",
+      "projects": 10
+    },
+    {
+      "name": "Matthias Wahl",
+      "projects": 10
+    },
+    {
+      "name": "Giedrius Statkevi\u010dius",
+      "projects": 9
+    },
+    {
+      "name": "Saswata Mukherjee",
+      "projects": 9
+    },
+    {
+      "name": "Zimu Zheng",
+      "projects": 9
+    },
+    {
+      "name": "Zhonghu Xu",
+      "projects": 9
+    },
+    {
+      "name": "Wang Yan",
+      "projects": 9
+    },
+    {
+      "name": "Ben Hirschberg",
+      "projects": 9
+    },
+    {
+      "name": "John Mertic",
+      "projects": 9
+    },
+    {
+      "name": "Robert Dahlberg",
+      "projects": 9
+    },
+    {
+      "name": "Xuzheng Chang",
+      "projects": 9
+    },
+    {
+      "name": "Hongbing Zhang",
+      "projects": 8
+    },
+    {
+      "name": "Rudraksh Pareek",
+      "projects": 8
+    },
+    {
+      "name": "Rahul Jadhav",
+      "projects": 8
+    },
+    {
+      "name": "Baohua Yang",
+      "projects": 8
+    },
+    {
+      "name": "Ankur Kothiwal",
+      "projects": 8
+    },
+    {
+      "name": "ashu ghildiyal",
+      "projects": 8
+    },
+    {
+      "name": "Charles-Edouard Br\u00e9t\u00e9ch\u00e9",
+      "projects": 8
+    },
+    {
+      "name": "Antonin Bas",
+      "projects": 8
+    },
+    {
+      "name": "Heinz Gies",
+      "projects": 8
+    },
+    {
+      "name": "Zhang Zhen",
+      "projects": 8
+    },
+    {
+      "name": "Laurent Broudoux",
+      "projects": 8
+    },
+    {
+      "name": "Yacine Kheddache",
+      "projects": 8
+    }
+  ],
+  "most_active_years": [
+    [
+      "2025",
+      185
+    ],
+    [
+      "2024",
+      138
+    ],
+    [
+      "2026",
+      126
+    ],
+    [
+      "2020",
+      10
+    ],
+    [
+      "2023",
+      8
+    ],
+    [
+      "2022",
+      4
+    ],
+    [
+      "2021",
+      2
+    ]
+  ],
+  "most_common_skills": [
+    [
+      "Python",
+      1128
+    ],
+    [
+      "Linux",
+      973
+    ],
+    [
+      "C++",
+      894
+    ],
+    [
+      "Git",
+      839
+    ],
+    [
+      "C",
+      806
+    ],
+    [
+      "Docker",
+      727
+    ],
+    [
+      "JavaScript",
+      680
+    ],
+    [
+      "GO",
+      646
+    ],
+    [
+      "Kubernetes",
+      549
+    ],
+    [
+      "React",
+      486
+    ],
+    [
+      "Java",
+      481
+    ],
+    [
+      "Data structures",
+      453
+    ],
+    [
+      "Bash",
+      390
+    ],
+    [
+      "Algorithm",
+      359
+    ],
+    [
+      "Node.js",
+      334
+    ],
+    [
+      "HTML",
+      300
+    ],
+    [
+      "API",
+      295
+    ],
+    [
+      "SQL",
+      286
+    ],
+    [
+      "CSS",
+      271
+    ],
+    [
+      "TypeScript",
+      262
+    ],
+    [
+      "Ubuntu",
+      243
+    ],
+    [
+      "MongoDB",
+      242
+    ],
+    [
+      "Operating system",
+      239
+    ],
+    [
+      "Database",
+      213
+    ],
+    [
+      "Machine Learning",
+      212
+    ],
+    [
+      "REST API",
+      203
+    ],
+    [
+      "Amazon Web Services",
+      193
+    ],
+    [
+      "Shell",
+      192
+    ],
+    [
+      "Rust",
+      187
+    ],
+    [
+      "MySQL",
+      184
+    ],
+    [
+      "Documentation",
+      181
+    ],
+    [
+      "Express",
+      175
+    ],
+    [
+      "Continuous integration",
+      173
+    ],
+    [
+      "Windows",
+      172
+    ],
+    [
+      "PostgreSQL",
+      158
+    ],
+    [
+      "Command line interface",
+      157
+    ],
+    [
+      "Vim",
+      153
+    ],
+    [
+      "Django",
+      147
+    ],
+    [
+      "Deep learning",
+      137
+    ],
+    [
+      "Front end",
+      128
+    ],
+    [
+      "Flask",
+      123
+    ],
+    [
+      "Blockchain",
+      123
+    ],
+    [
+      "Android",
+      109
+    ],
+    [
+      "Deployment",
+      104
+    ],
+    [
+      "Arduino",
+      101
+    ],
+    [
+      "JSON",
+      96
+    ],
+    [
+      "GitHub API",
+      95
+    ],
+    [
+      "macOS",
+      88
+    ],
+    [
+      "Compiler",
+      88
+    ],
+    [
+      "Web app",
+      88
+    ]
+  ]
+}
